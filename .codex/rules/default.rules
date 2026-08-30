@@ -1,0 +1,4 @@
+# Project-specific Codex command rules.
+#
+# Add explicit prefix_rule(...) entries here when this project needs persistent
+# command approvals. Balrog leaves this file empty by default.

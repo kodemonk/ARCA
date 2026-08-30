@@ -1,0 +1,13 @@
+# Per-project Codex runtime state
+auth.json
+history.jsonl
+app-server-control/
+app-server-daemon/
+log/
+sessions/
+archived_sessions/
+shell_snapshots/
+state*.sqlite*
+models_cache.json
+version.json
+tmp/
